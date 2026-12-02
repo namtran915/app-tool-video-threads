@@ -1,5 +1,10 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.7
+- **Luôn nhớ thiết bị & tự khôi phục bản quyền khi tải bản mới / cài đè ESign**:
+  - **iPhone iOS & Android**: lưu mã định danh thiết bị & bản quyền bền vững trong **iOS Keychain** / **Android ID**, tự đồng bộ lại bản quyền ngay khi cài mới hoặc cài đè qua ESign / AltStore / SideStore kể cả khi đổi chứng chỉ ký (tự khớp lại theo Key + SĐT, giữ nguyên nguyên tắc mỗi Key chỉ dùng trên 1 thiết bị).
+  - **PC (macOS & Windows)**: tự kiểm tra và khôi phục file bản quyền khi cài lại hoặc cập nhật bản mới trên cùng máy.
+
 ## v3.0.6
 - **Cập nhật bộ icon Mobile (iOS & Android)**: dùng lại đúng mẫu logo xanh đặc trưng từ bản `v3.0.3` cho cả 4 bản Mobile (iOS `.ipa` & Android `.apk`), riêng **bản Free** gắn thêm nhãn **`FREE`** rõ nét bên dưới cùng.
 
