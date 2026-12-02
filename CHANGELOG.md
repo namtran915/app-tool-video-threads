@@ -1,5 +1,8 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.6
+- **Cập nhật bộ icon Mobile (iOS & Android)**: dùng lại đúng mẫu logo xanh đặc trưng từ bản `v3.0.3` cho cả 4 bản Mobile (iOS `.ipa` & Android `.apk`), riêng **bản Free** gắn thêm nhãn **`FREE`** rõ nét bên dưới cùng.
+
 ## v3.0.5
 - **Sửa triệt để lỗi macOS báo *"ứng dụng bị hỏng"* (`CodeResources`)**: chuẩn hoá toàn bộ tên tệp tài nguyên về ASCII thuần để `codesign --verify --deep --strict` nguyên vẹn 100% trên file `.dmg` (Apple Silicon M1–M4 & Intel, macOS 12+).
 - **Hoàn thiện đồng bộ đầy đủ Pro từ PC sang Mobile (iPhone iOS & Android)**:
