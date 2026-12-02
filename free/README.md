@@ -6,16 +6,16 @@ Phiên bản miễn phí hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**,
 
 ---
 
-## Tải bản FREE theo thiết bị
+## Tải bản FREE theo thiết bị (1 chạm)
 
-Tất cả bộ cài đặt được phát hành tại **[Releases mới nhất](https://github.com/namtran915/app-tool-video-threads/releases/latest)**:
+| Thiết bị | Tên file | Tải trực tiếp | Hướng dẫn cài đặt |
+| :--- | :--- | :--- | :--- |
+| **macOS 12+** *(Intel & Chip M)* | `ThreadsVideoMaker-Free-macOS-Universal.dmg` | [Tải macOS Free (.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Free-macOS-Universal.dmg) | [Xem hướng dẫn macOS](../docs/CAI_DAT_MACOS.md) |
+| **Windows 10 / 11** *(64-bit)* | `ThreadsVideoMaker-Free-Win64.zip` | [Tải Windows Free (.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Free-Win64.zip) | [Xem hướng dẫn Windows](../docs/CAI_DAT_WINDOWS.md) |
+| **Android** *(APK)* | `ThreadsStudio-free-android.apk` | [Tải Android Free (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-free-android.apk) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
+| **iPhone / iPad** *(iOS sideload)* | `ThreadsStudio-free-iOS.ipa` | [Tải iOS Free (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-free-iOS.ipa) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 
-| Thiết bị | Tên file tải về | Hướng dẫn cài đặt |
-| :--- | :--- | :--- |
-| **macOS 12+** *(Intel & Chip M)* | `ThreadsVideoMaker-Free-macOS-Universal.dmg` | [Xem hướng dẫn macOS](../docs/CAI_DAT_MACOS.md) |
-| **Windows 10 / 11** *(64-bit)* | `ThreadsVideoMaker-Free-Win64.zip` | [Xem hướng dẫn Windows](../docs/CAI_DAT_WINDOWS.md) |
-| **Android** *(APK)* | `ThreadsStudio-free-android.apk` | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
-| **iPhone / iPad** *(iOS)* | `ThreadsStudio-free-iOS.ipa` | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
+> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json` · [Trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
 
 ---
 
@@ -33,7 +33,4 @@ Tất cả bộ cài đặt được phát hành tại **[Releases mới nhất]
 - **Được dùng miễn phí:** Quét bài Threads, ảnh đính kèm & bình luận nhiều tim; giọng đọc tiếng Việt tự nhiên; làm mờ tên / che từ vi phạm; nền chuyển động theo chủ đề; chèn Meme / SFX; tự động kiểm tra cập nhật.
 - **Tính năng thuộc bản PRO (khoá trên bản Free):** Ghép video kể chuyện dài 20–60 phút, quét hàng loạt nhiều link cùng lúc, quét sản phẩm Affiliate, và xuất không giới hạn lượt/ngày.
 
-Muốn nâng cấp bản PRO dùng không giới hạn & **không cần vượt link**: xem **[Mục Bản PRO](../pro/README.md)** hoặc liên hệ:
-- **Zalo**: `0356477132`
-- **Telegram**: [@namtrann21](https://t.me/namtrann21)
-- **Kênh thông báo**: [t.me/toolthreads](https://t.me/toolthreads)
+Điều hướng nhanh: **[Trang chủ](../README.md)** · **[Chuyển sang bản PRO](../pro/README.md)** · Zalo `0356477132` · Telegram [@namtrann21](https://t.me/namtrann21) · [t.me/toolthreads](https://t.me/toolthreads)
