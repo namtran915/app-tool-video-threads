@@ -23,7 +23,7 @@ Dành cho người dùng miễn phí: vượt link Link4M để nhận mã `FREE
 | **PC** | **macOS 12+** *(Intel & Chip M)* | `ThreadsVideoMaker-Free-macOS-Universal.dmg` |
 | **PC** | **Windows 10 / 11** *(64-bit)* | `ThreadsVideoMaker-Free-Win64.zip` |
 | **Mobile** | **Android** *(APK)* | `ThreadsStudio-free-android.apk` |
-| **Mobile** | **iPhone / iPad** *(iOS)* | `ThreadsStudio-free-iOS-unsigned.ipa` |
+| **Mobile** | **iPhone / iPad** *(iOS)* | `ThreadsStudio-free-iOS.ipa` |
 
 ---
 
@@ -36,7 +36,7 @@ Dành cho người dùng sử dụng **Key bản quyền (1 tháng / 6 tháng / 
 | **PC** | **macOS 12+** *(Intel & Chip M)* | `ThreadsVideoMaker-Pro-macOS-Universal.dmg` |
 | **PC** | **Windows 10 / 11** *(64-bit)* | `ThreadsVideoMaker-Pro-Win64.zip` |
 | **Mobile** | **Android** *(APK)* | `ThreadsStudio-pro-android.apk` |
-| **Mobile** | **iPhone / iPad** *(iOS)* | `ThreadsStudio-pro-iOS-unsigned.ipa` |
+| **Mobile** | **iPhone / iPad** *(iOS)* | `ThreadsStudio-pro-iOS.ipa` |
 
 ---
 

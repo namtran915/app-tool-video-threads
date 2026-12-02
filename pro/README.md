@@ -15,7 +15,7 @@ Tất cả bộ cài đặt được phát hành tại **[Releases mới nhất]
 | **macOS 12+** *(Intel & Chip M)* | `ThreadsVideoMaker-Pro-macOS-Universal.dmg` | [Xem hướng dẫn macOS](../docs/CAI_DAT_MACOS.md) |
 | **Windows 10 / 11** *(64-bit)* | `ThreadsVideoMaker-Pro-Win64.zip` | [Xem hướng dẫn Windows](../docs/CAI_DAT_WINDOWS.md) |
 | **Android** *(APK)* | `ThreadsStudio-pro-android.apk` | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
-| **iPhone / iPad** *(iOS)* | `ThreadsStudio-pro-iOS-unsigned.ipa` | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
+| **iPhone / iPad** *(iOS)* | `ThreadsStudio-pro-iOS.ipa` | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 
 ---
 
