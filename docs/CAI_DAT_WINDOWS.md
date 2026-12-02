@@ -7,8 +7,8 @@
 
 ## Các bước cài đặt
 1. Tải gói `.zip` dành cho Windows tại mục **Releases**:
-   - Bản Pro: `ThreadsVideoMaker-Win64.zip`
-   - Bản Free: `ThreadsVideoMakerFree-Win64.zip`
+   - Bản Pro: `ThreadsVideoMaker-Pro-Win64.zip`
+   - Bản Free: `ThreadsVideoMaker-Free-Win64.zip`
 2. Nhấp chuột phải vào file `.zip` → chọn **Extract All...** để giải nén ra một thư mục riêng (ví dụ `D:\ThreadsVideoMaker\`). **Không chạy trực tiếp khi file vẫn còn nằm bên trong tệp nén `.zip`.**
 3. Mở thư mục vừa giải nén và nhấp đúp file **`ThreadsVideoMaker.exe`** (hoặc `ThreadsVideoMakerFree.exe`).
 

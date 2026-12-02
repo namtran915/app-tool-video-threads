@@ -17,6 +17,7 @@ Giao diện bản Mobile được thiết kế riêng cho màn hình cảm ứng
 2. Cài đặt file `.ipa` vào iPhone bằng một trong các công cụ cài bên thứ 3:
    - **Sideloadly**, **AltStore**, hoặc **SideStore** (dùng Apple ID cá nhân, không cần App Store).
    - **ESign / GBox / Scarlet** (ký trực tiếp bằng chứng chỉ trên iPhone) hoặc **TrollStore** (cài vĩnh viễn không cần gia hạn chứng chỉ).
+   - Có thể thêm nhanh **Nguồn cập nhật (Source JSON)** trong AltStore / SideStore / ESign: `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json`
 3. Vào **Cài đặt iPhone → Cài đặt chung → Quản lý VPN & Thiết bị** → chọn **Tin cậy** hồ sơ ứng dụng vừa cài.
 4. Khi mở app lần đầu và xuất video, chọn **Cho phép thêm vào Ảnh (Photos)** để app lưu file MP4 chuẩn cao nhất (`AVAssetExportPresetHighestQuality`) thẳng vào album Ảnh.
 
