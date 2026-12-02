@@ -1,5 +1,12 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.5
+- **Sửa triệt để lỗi macOS báo *"ứng dụng bị hỏng"* (`CodeResources`)**: chuẩn hoá toàn bộ tên tệp tài nguyên về ASCII thuần để `codesign --verify --deep --strict` nguyên vẹn 100% trên file `.dmg` (Apple Silicon M1–M4 & Intel, macOS 12+).
+- **Hoàn thiện đồng bộ đầy đủ Pro từ PC sang Mobile (iPhone iOS & Android)**:
+  - Bổ sung **Xem trước thẻ Threads trực tiếp** theo 5 giao diện (`Sáng`, `Tối`, `Kem ấm`, `Kính mờ`, `Đêm sâu`), Watermark & nhãn Meme ngay trong bước Tùy chỉnh.
+  - Bổ sung **tự chèn nhãn Meme theo cảm xúc** vào cả bản xem trước lẫn thẻ MP4 xuất ra (iOS & Android), hỗ trợ thêm/sửa tên tài khoản (`@username`), đổi thứ tự lên/xuống và sao chép toàn bộ kịch bản.
+  - Nâng cấp mục **Săn SP & Affiliate**: hiển thị đầy đủ tên ngành tiếng Việt và danh sách các bài hỏi sản phẩm tìm được để chọn phân tích từng bài.
+
 ## v3.0.4
 - **Sửa triệt để quét bài viết Threads trên iPhone & Android**: gắn trực tiếp WebView vào cửa sổ hệ thống với cấu hình trình duyệt Desktop, cơ chế tự chờ DOM render + cuộn nạp bình luận, trích xuất chính xác bài gốc, bình luận nhiều tim và tìm kiếm theo chủ đề ngay trên điện thoại.
 - **Đồng bộ đầy đủ chức năng Pro từ PC sang Mobile**:

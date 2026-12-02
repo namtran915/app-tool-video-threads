@@ -25,7 +25,7 @@ Phiên bản chuyên nghiệp dành cho **macOS 12+ (Intel & Chip M)**, **Window
 - **Ghép video kể chuyện dài 20–60 phút** (tự chia đoạn tối ưu RAM).
 - **Quét hàng loạt nhiều link Threads cùng lúc** & tự động xếp hàng dựng video.
 - **Săn bài hỏi sản phẩm & gom bình luận Affiliate**.
-- **Lưu Preset Kênh & xuất file Caption SEO** tự động đi kèm mỗi video.
+- **Lưu Preset Kênh, Xem trước thẻ trực tiếp, Tự chèn nhãn Meme theo cảm xúc & xuất Caption SEO** tự động đi kèm mỗi video (đồng bộ trên cả PC & Mobile).
 - Đầy đủ giọng đọc tiếng Việt mượt mà, nền 3D theo chủ đề, Meme/SFX, làm mờ tên & che từ nhạy cảm, tự động kiểm tra cập nhật.
 
 ---
