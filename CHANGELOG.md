@@ -1,5 +1,15 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.8
+- **Nâng cấp KeyAdmin iOS**: tạo hàng loạt Key theo số lượng tuỳ chọn (lên đến 200 Key/lần), xuất file `.txt` dạng `<key> | <thời hạn>` dễ bán dần; bổ sung gói ngày/giờ/tháng đa dạng (`1h` test tặng khách dùng thử, `1d`, `3d`, `7d`, `15d`, `1m`, `3m`, `6m`, `12m`, `forever`).
+- **Sửa triệt để quét tìm bài tự động trên Mobile (iOS & Android)**: khắc phục lỗi quét chủ đề không ra bài và hiển thị đầy đủ chỉ số tương tác trên thẻ Threads (**Tim · Bình luận · Đăng lại · Chia sẻ**).
+- **Giọng đọc thuần Việt trên iOS & Android**: chuyển ưu tiên đọc tiếng Việt chuẩn giọng Việt tự nhiên (không còn giọng tiếng Anh đọc chữ tiếng Việt).
+- **Chuẩn hoá chính tả & dịch từ viết tắt tiếng Việt trên CẢ bản Free và Pro**: tự mở rộng từ viết tắt/teencode tiếng Việt rõ nghĩa trên thẻ video lẫn giọng đọc, rà soát chính tả toàn bộ giao diện.
+- **Giao diện Mobile tông sáng hiện đại & bảo mật hệ thống**:
+  - Thiết kế lại giao diện Mobile tông sáng tinh gọn, dễ sử dụng, bỏ hoàn toàn các mục thừa không liên quan.
+  - **Bản Free**: đặt sẵn màn hình **Vượt Link Lấy Key Free (5 lượt/ngày)** ngay đầu màn hình khoá khi mở app.
+  - **Ẩn hoàn toàn địa chỉ máy chủ bản quyền** và khoá chỉnh sửa thủ công trong ứng dụng.
+
 ## v3.0.7
 - **Luôn nhớ thiết bị & tự khôi phục bản quyền khi tải bản mới / cài đè ESign**:
   - **iPhone iOS & Android**: lưu mã định danh thiết bị & bản quyền bền vững trong **iOS Keychain** / **Android ID**, tự đồng bộ lại bản quyền ngay khi cài mới hoặc cài đè qua ESign / AltStore / SideStore kể cả khi đổi chứng chỉ ký (tự khớp lại theo Key + SĐT, giữ nguyên nguyên tắc mỗi Key chỉ dùng trên 1 thiết bị).
