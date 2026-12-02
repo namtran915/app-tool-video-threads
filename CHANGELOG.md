@@ -1,5 +1,14 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.4
+- **Sửa triệt để quét bài viết Threads trên iPhone & Android**: gắn trực tiếp WebView vào cửa sổ hệ thống với cấu hình trình duyệt Desktop, cơ chế tự chờ DOM render + cuộn nạp bình luận, trích xuất chính xác bài gốc, bình luận nhiều tim và tìm kiếm theo chủ đề ngay trên điện thoại.
+- **Đồng bộ đầy đủ chức năng Pro từ PC sang Mobile**:
+  - **Săn Bài & Affiliate**: Quét truyện theo 5 chủ đề PC (Ma/Tâm linh, Cuộc sống, Hài hước, Gia đình, Tình yêu), ghép truyện dài, quét bài hỏi sản phẩm & gom bình luận theo ngành, tính điểm tiềm năng và tạo Caption SEO.
+  - **Tạo Video nâng cao (Pro)**: Chọn & xếp hạng bình luận nổi bật, ẩn tên tác giả, chuẩn hoá từ đọc tắt & làm mềm từ nhạy cảm, Preset Kênh, 5 Preset Giọng đọc PC, nhập kịch bản thủ công (`---`) và Quét/Xuất hàng loạt nhiều link.
+  - **Bản Free**: Giữ giao diện gọn nhẹ, tập trung vào quét bài viết mượt mà và vượt link Link4M 5 lượt/ngày.
+- **Đồng bộ video nền & nhạc nền tặng kèm (`Minecraft Parkour`, `Nấu Ăn TikTok` & 4 bản nhạc nền PC)**: tích hợp trực tiếp vào bộ cài iOS `.ipa`, Android `.apk`, hỗ trợ chọn thêm video nền từ thư viện máy, chọn đủ 5 giao diện thẻ PC (`Sáng`, `Tối`, `Kem ấm`, `Kính mờ`, `Đêm sâu`), logo riêng bản Pro/Free và bảo đảm PC luôn có sẵn nền ngay cả khi thư mục trống.
+- **Giao diện tối giản sang trọng & Hỗ trợ mở macOS 1 chạm**: thiết kế lại giao diện PC/Mobile theo tông trung tính tinh gọn; file `.dmg` macOS có sẵn **`Mo_App_Lan_Dau.command`** giúp cài và mở ngay chỉ với 1 nhấp đúp.
+
 ## v3.0.3
 - **Hoàn thiện giọng đọc tiếng Việt trong MP4 trên iOS & Android**:
   - iOS (`AVSpeechSynthesizer` + `AVMutableComposition`): ghép trực tiếp track âm thanh tiếng Việt khớp từng thẻ nội dung vào file MP4 và giữ nguyên âm thanh khi nối nhiều đoạn video dài.
