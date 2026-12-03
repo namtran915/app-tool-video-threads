@@ -1,5 +1,11 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.9
+- **Tinh gọn triệt để bản FREE trên mọi thiết bị (macOS, Windows, iPhone iOS, Android)**:
+  - Gỡ bỏ toàn bộ chức năng quét truyện tự động, tìm bài/nghiên cứu sản phẩm Affiliate, chạy hàng loạt nhiều link và nhập kịch bản thủ công khỏi bản Free.
+  - Bản Free giờ tập trung gọn nhẹ duy nhất vào **nhập/dán Link bài viết Threads -> Quét bài & bình luận -> Chỉnh giao diện/giọng đọc -> Xuất video MP4** (5 lượt/ngày qua vượt link).
+  - Bản **PRO** giữ nguyên toàn bộ chức năng nâng cao trên cả PC và Mobile.
+
 ## v3.0.8
 - **Nâng cấp KeyAdmin iOS**: tạo hàng loạt Key theo số lượng tuỳ chọn (lên đến 200 Key/lần), xuất file `.txt` dạng `<key> | <thời hạn>` dễ bán dần; bổ sung gói ngày/giờ/tháng đa dạng (`1h` test tặng khách dùng thử, `1d`, `3d`, `7d`, `15d`, `1m`, `3m`, `6m`, `12m`, `forever`).
 - **Sửa triệt để quét tìm bài tự động trên Mobile (iOS & Android)**: khắc phục lỗi quét chủ đề không ra bài và hiển thị đầy đủ chỉ số tương tác trên thẻ Threads (**Tim · Bình luận · Đăng lại · Chia sẻ**).
