@@ -1,5 +1,12 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.12
+- **Mục Video hướng dẫn cài đặt tách riêng (`/#guides`) cho đầy đủ 4 thiết bị**: xem trực tiếp video + poster hướng dẫn từng bước cho **macOS Terminal**, **Windows (giải nén & mở `.exe`)**, **iPhone / iPad** và **Android APK** trên [`threadsstudio.pages.dev/#guides`](https://threadsstudio.pages.dev/#guides).
+- **Ưu đãi khai trương đếm ngược 14 ngày & gạch giá gốc giảm 40% – 70%** từ gói thấp tới cao, kèm **hệ thống kiểm tra chống robot Cloudflare Turnstile** trước khi tạo mã chuyển khoản VietQR.
+- **Tuỳ chỉnh viền thẻ & bố cục Threads trên cả PC và Mobile**: thêm 4 kiểu viền (**Viền trắng phát sáng**, **Viền sáng**, **Viền tối**, **Không viền**), kiểu **Xếp hàng cột / cuộn cột Threads** (`column_feed` / `column_scroll`) và nhiều mẫu mở đầu/viral (`classic_hook`, `sticker_pop`, `meme_poster`, `quote_viral`).
+- **Bộ hình nền Pro nghệ thuật mở rộng** (`pro_cloud_blue`, `pro_meadow_sky`, `pro_velvet_plum`, `pro_white_halo`, `pro_midnight_glass`, `pro_warm_editorial`) đồng bộ giữa PC và iOS/Android.
+- **Mở khoá chức năng thêm ảnh/nhạc Meme bên ngoài cho TẤT CẢ các bản (cả Free lẫn Pro)** trên cả PC và Mobile.
+
 ## v3.0.11
 - **Trang chủ chính thức mới `https://threadsstudio.pages.dev`**: gọn nhẹ, tông sáng hiện đại, tích hợp **video hướng dẫn cài đặt từng bước** cho **macOS Terminal** (không cần nhập Key khi mở đầu) và **iPhone iOS**, cùng hướng dẫn **Windows** giải nén mở `.exe` trực tiếp.
 - **Hệ thống thông báo bản cập nhật mới tự động** trên cả PC và Mobile (hiện thông báo hệ thống + hộp thoại nhắc tải ngay khi có phiên bản mới).

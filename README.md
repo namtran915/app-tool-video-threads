@@ -8,7 +8,9 @@
 
 ## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Từ phiên bản **v3.0.11**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(thiết bị đã từng dùng Key Pro sẽ tự khóa vĩnh viễn chế độ Free)*.
+Từ phiên bản **v3.0.12**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(thiết bị đã từng dùng Key Pro sẽ tự khóa vĩnh viễn chế độ Free)*.
+
+> **Video hướng dẫn cài đặt từng bước cho đủ 4 nền tảng (macOS, Windows, iPhone iOS, Android):** [Mở mục Video Hướng Dẫn Cài (#guides)](https://threadsstudio.pages.dev/#guides)
 
 | Thiết bị | Nền tảng | Tải trực tiếp (1 chạm) | Hướng dẫn |
 | :--- | :--- | :--- | :--- |
@@ -29,6 +31,9 @@ Từ phiên bản **v3.0.11**, mỗi thiết bị chỉ cần tải **1 bộ cà
 | Giọng đọc thuần Việt mượt mà & chuẩn hoá chính tả | Có | Có |
 | Video dài nền mờ 2 bên kiểu YouTube (`16:9` / kể chuyện dài) | Có | Chỉ Free `9:16` / `16:9` link đơn |
 | Lọc bỏ link quảng cáo đối thủ khi quét sản phẩm / bình luận | Có | Cơ bản |
+| Tuỳ chọn viền thẻ (`Phát sáng trắng`, `Sáng`, `Tối`, `Không viền`) & Xếp cột Threads / mẫu Viral | Có | Có |
+| Thêm ảnh/SFX Meme từ thiết bị bên ngoài (`Free & Pro`) | Có | Có |
+| Bộ hình nền Pro nghệ thuật mở rộng (`Mây xanh`, `Đồng cỏ`, `Tím nhung`, `Halo trắng`, `Đêm kính`, `Kem biên tập`) | Có | Khoá |
 | Giới hạn xuất video mỗi ngày | **Không giới hạn** | **5 lượt / ngày** *(reset 00:00 giờ VN)* |
 | Vượt link Link4M hàng ngày | **Không cần** | Cần GetKey hàng ngày |
 | Ghép video kể chuyện dài 20–60 phút & Quét hàng loạt | Có | Khoá |
