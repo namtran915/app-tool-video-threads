@@ -1,50 +1,37 @@
-# Threads Video Maker — Studio Pro & Free (PC & Mobile)
+# Threads Studio — Video Maker (PC & Mobile · Free + Pro hợp nhất)
 
-Ứng dụng tự động biến bài viết & bình luận Threads thành video chuẩn TikTok / YouTube Shorts / Reels với giọng đọc tiếng Việt tự nhiên, hiệu ứng mượt mà, hỗ trợ đầy đủ **PC (macOS 12+ Intel/Chip M, Windows 64-bit)** và **Mobile (iPhone iOS, Android)**.
+Ứng dụng tự động biến bài viết & bình luận Threads thành video chuẩn TikTok / YouTube Shorts / YouTube 16:9 nền mờ với giọng đọc thuần Việt tự nhiên, hỗ trợ đầy đủ **PC (macOS 12+ Intel/Chip M, Windows 64-bit)** và **Mobile (iPhone iOS, Android)**.
 
-> **Trang tải đầy đủ các phiên bản:** [Releases mới nhất](https://github.com/namtran915/app-tool-video-threads/releases/latest) · **Kênh thông báo:** [Telegram @toolthreads](https://t.me/toolthreads) · **Cấp Key & Hỗ trợ:** Zalo `0356477132` · Telegram [@namtrann21](https://t.me/namtrann21)
-
----
-
-## 1. TẢI BẢN FREE (PC & Mobile — Vượt link Link4M · 5 lượt/ngày)
-
-Dùng miễn phí bằng cách vượt link Link4M nhận mã `FREE-...` mở khóa **5 lượt xuất video/ngày** (reset lúc `00:00` giờ Việt Nam). Chi tiết xem thêm tại **[Mục FREE](./free/README.md)**.
-
-| Thiết bị | Nền tảng | Tải trực tiếp (1 chạm) | Hướng dẫn |
-| :--- | :--- | :--- | :--- |
-| **PC** | **macOS 12+** *(Intel & Chip M)* | [Tải macOS Free (.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Free-macOS-Universal.dmg) | [Cài macOS](./docs/CAI_DAT_MACOS.md) |
-| **PC** | **Windows 10 / 11** *(64-bit)* | [Tải Windows Free (.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Free-Win64.zip) | [Cài Windows](./docs/CAI_DAT_WINDOWS.md) |
-| **Mobile** | **Android** *(APK)* | [Tải Android Free (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-free-android.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
-| **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS Free (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-free-iOS.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
+> **Web Mua Key Pro Tự Động (24/7):** [Mở trang Shop nhận Key ngay qua QR](https://threads-studio-backend.khanhnamnam67.workers.dev/shop) · **Releases:** [Releases mới nhất](https://github.com/namtran915/app-tool-video-threads/releases/latest) · **Kênh thông báo:** [Telegram @toolthreads](https://t.me/toolthreads) · **Hỗ trợ:** Telegram [@namtrann21](https://t.me/namtrann21)
 
 ---
 
-## 2. TẢI BẢN PRO (PC & Mobile — Nhập Key bản quyền · Không vượt link)
+## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Kích hoạt bằng **Key bản quyền (1 tháng / 6 tháng / Vĩnh viễn)**: dùng thẳng, **không vượt link**, không giới hạn lượt xuất mỗi ngày. Chi tiết xem thêm tại **[Mục PRO](./pro/README.md)**.
+Từ phiên bản **v3.0.10**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(thiết bị đã từng dùng Key Pro sẽ tự khóa vĩnh viễn chế độ Free)*.
 
 | Thiết bị | Nền tảng | Tải trực tiếp (1 chạm) | Hướng dẫn |
 | :--- | :--- | :--- | :--- |
-| **PC** | **macOS 12+** *(Intel & Chip M)* | [Tải macOS Pro (.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Pro-macOS-Universal.dmg) | [Cài macOS](./docs/CAI_DAT_MACOS.md) |
-| **PC** | **Windows 10 / 11** *(64-bit)* | [Tải Windows Pro (.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Pro-Win64.zip) | [Cài Windows](./docs/CAI_DAT_WINDOWS.md) |
-| **Mobile** | **Android** *(APK)* | [Tải Android Pro (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-pro-android.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
-| **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS Pro (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-pro-iOS.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
+| **PC** | **macOS 12+** *(Intel & Chip M Universal)* | [Tải macOS (.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-macOS-Universal.dmg) | [Cài macOS](./docs/CAI_DAT_MACOS.md) |
+| **PC** | **Windows 10 / 11** *(64-bit)* | [Tải Windows (.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Win64.zip) | [Cài Windows](./docs/CAI_DAT_WINDOWS.md) |
+| **Mobile** | **Android** *(APK)* | [Tải Android (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
+| **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
 
 > **iPhone / iPad (AltStore / SideStore / ESign Source URL):** Thêm nguồn `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json` để tải & cập nhật trực tiếp bản `.ipa` trên iPhone · [Mở trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
 
 ---
 
-## So sánh bản Pro và bản Free
+## So sánh chế độ Pro và chế độ Free
 
-| Tính năng | Bản Pro | Bản Free (Vượt link Link4M) |
+| Tính năng | Chế độ Pro (Key bản quyền) | Chế độ Free (Vượt link Link4M) |
 | :--- | :---: | :---: |
 | Quét bài Threads, ảnh đính kèm, bình luận nhiều tim | Có | Có |
-| Giọng đọc 100% tiếng Việt mượt mà & làm mờ tên / che từ vi phạm | Có | Có |
-| Tự tạo nền chuyển động theo chủ đề & chèn Meme / SFX | Có | Có |
+| Giọng đọc thuần Việt mượt mà & chuẩn hoá chính tả | Có | Có |
+| Video dài nền mờ 2 bên kiểu YouTube (`16:9` / kể chuyện dài) | Có | Chỉ Free `9:16` / `16:9` link đơn |
+| Lọc bỏ link quảng cáo đối thủ khi quét sản phẩm / bình luận | Có | Cơ bản |
 | Giới hạn xuất video mỗi ngày | **Không giới hạn** | **5 lượt / ngày** *(reset 00:00 giờ VN)* |
 | Vượt link Link4M hàng ngày | **Không cần** | Cần GetKey hàng ngày |
-| Ghép video kể chuyện dài 20–60 phút | Có | Khoá |
-| Quét hàng loạt nhiều link cùng lúc | Có | Khoá |
+| Ghép video kể chuyện dài 20–60 phút & Quét hàng loạt | Có | Khoá |
 | Săn bài hỏi sản phẩm & gom bình luận Affiliate | Có | Khoá |
 | Tự động kiểm tra & cập nhật phiên bản mới | Có | Có |
 
@@ -52,8 +39,9 @@ Kích hoạt bằng **Key bản quyền (1 tháng / 6 tháng / Vĩnh viễn)**: 
 
 ## Tài liệu hướng dẫn chi tiết
 
-- [Mục bản FREE (chi tiết & lấy Key Free)](./free/README.md)
-- [Mục bản PRO (chi tiết & kích hoạt Key)](./pro/README.md)
+- [Web Mua Key Pro Tự Động 24/7](https://threads-studio-backend.khanhnamnam67.workers.dev/shop)
+- [Mục chế độ FREE (chi tiết & lấy Key Free)](./free/README.md)
+- [Mục chế độ PRO (chi tiết & kích hoạt Key)](./pro/README.md)
 - [Hướng dẫn cài đặt trên macOS 12+ (Chip Intel & Chip M)](./docs/CAI_DAT_MACOS.md)
 - [Hướng dẫn cài đặt trên Windows 10 / 11](./docs/CAI_DAT_WINDOWS.md)
 - [Hướng dẫn cài đặt trên iPhone (.ipa) & Android (.apk)](./docs/CAI_DAT_MOBILE.md)
@@ -64,6 +52,6 @@ Kích hoạt bằng **Key bản quyền (1 tháng / 6 tháng / Vĩnh viễn)**: 
 
 ## Liên hệ hỗ trợ & Cấp Key bản quyền
 
-- **Zalo**: `0356477132`
-- **Telegram cá nhân**: [@namtrann21](https://t.me/namtrann21)
-- **Kênh Telegram thông báo & cập nhật**: [t.me/toolthreads](https://t.me/toolthreads)
+- **Web mua Key tự động 24/7 (PayOS QR):** https://threads-studio-backend.khanhnamnam67.workers.dev/shop
+- **Telegram cá nhân (xin Key test 1h & hỗ trợ):** [@namtrann21](https://t.me/namtrann21)
+- **Kênh Telegram thông báo & cập nhật:** [t.me/toolthreads](https://t.me/toolthreads)

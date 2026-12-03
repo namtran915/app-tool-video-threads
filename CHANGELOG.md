@@ -1,5 +1,12 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.10
+- **Ra mắt Web bán Key tự động PayOS 24/7 (`/shop`)**: thanh toán QR ngân hàng nhanh gọn không cần tạo tài khoản, trả Key ngay trên màn hình cùng nhắc nhở chụp màn hình lưu lại mã Key, tra cứu lại đơn hàng mọi lúc.
+- **Hợp nhất Free & Pro trong 1 bộ cài duy nhất trên PC & Mobile**: 1 file duy nhất cho macOS, Windows, Android và iOS; thiết bị đã từng kích hoạt Key Pro sẽ khóa vĩnh viễn chế độ Free.
+- **Nền mờ 2 bên kiểu YouTube cho video dài (`16:9`)**: giữ khung nội dung nét ở giữa và làm mờ mềm 2 bên trên cả PC, iOS và Android.
+- **Tự lọc bỏ link quảng cáo của người khác khi quét sản phẩm & bình luận**: tự động xoá link affiliate đối thủ và bình luận spam link khi gom nội dung dựng video.
+- **Hoàn thiện Mobile 100% như PC**: đồng bộ quét `threads.com` + `text_fragments`, sửa triệt để lỗi chính tả tiếng Việt (`vitamin C`, `size M`, `e-commerce`...), nâng cấp giọng đọc thuần Việt trên iOS & Android, gỡ bỏ toàn bộ thông tin liên hệ cá nhân cũ và tích hợp nút **Mua Key Pro Tự Động (24/7)** ngay trong app.
+
 ## v3.0.9
 - **Tinh gọn triệt để bản FREE trên mọi thiết bị (macOS, Windows, iPhone iOS, Android)**:
   - Gỡ bỏ toàn bộ chức năng quét truyện tự động, tìm bài/nghiên cứu sản phẩm Affiliate, chạy hàng loạt nhiều link và nhập kịch bản thủ công khỏi bản Free.

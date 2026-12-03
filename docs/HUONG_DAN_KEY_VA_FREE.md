@@ -12,9 +12,9 @@
 - Khi kích hoạt thành công, hệ thống tự gửi thông báo xác nhận thiết bị về kênh quản trị của đội ngũ hỗ trợ.
 
 ### Liên hệ mua Key / Bảo hành chính chủ
-- **Zalo**: `0356477132`
-- **Telegram**: [@namtrann21](https://t.me/namtrann21)
-- **Kênh Telegram thông báo & cập nhật**: [t.me/toolthreads](https://t.me/toolthreads)
+- **Web Shop mua Key tự động 24/7 (PayOS QR — không cần tạo tài khoản, nhớ chụp màn hình lưu Key):** https://threads-studio-backend.khanhnamnam67.workers.dev/shop
+- **Telegram (nhận Key test 1h & hỗ trợ):** [@namtrann21](https://t.me/namtrann21)
+- **Kênh Telegram thông báo & cập nhật:** [t.me/toolthreads](https://t.me/toolthreads)
 
 ---
 
