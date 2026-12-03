@@ -1,5 +1,15 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.13
+- **Web `ToolViet Studio` tối ưu chuyển đổi & quota**:
+  - **Chống chạm trần 1.000 lượt ghi KV/ngày (gói Cloudflare Free)**: gom ghi `/api/shop/visit` và hạ cấp an toàn khi gần ngưỡng quota KV.
+  - **Hệ thống Mã giảm giá / Mã Cộng tác viên (CTV)**: hỗ trợ nhập mã giới thiệu giảm thêm 5–10% khi mua Key qua VietQR, quản lý mã CTV từ Admin & bot `/ctv`, và tự gửi thông báo hoa hồng + tên CTV về nhóm Telegram khi đơn hàng thanh toán xong.
+  - **Chuẩn bị sẵn cấu hình đổi tên miền riêng, Google Search Console & Turnstile**: hỗ trợ biến `SITE_ORIGIN`, xác minh GSC và tài liệu cấu hình.
+- **App PC & Mobile (`Threads Studio` v3.0.13)**:
+  - **Highlight chữ chạy theo giọng đọc (kiểu Karaoke / TikTok) & Hook 2 giây đầu** đồng bộ trên PC, iPhone iOS và Android.
+  - **Tự động xuất ảnh bìa (Thumbnail `.jpg`) kèm video MP4** và tạo sẵn **Caption + Hashtag chuẩn SEO** để copy đăng TikTok / Reels / Shorts ngay lập tức.
+  - **Gợi ý tốc độ giọng đọc & nhạc nền tự động theo chủ đề** (Chuyện ma/tâm linh, Drama/hài, Tâm sự/tình cảm, Review sản phẩm...) kèm áp dụng 1 chạm trên cả PC và Mobile.
+
 ## v3.0.12
 - **Mục Video hướng dẫn cài đặt tách riêng (`/#guides`) cho đầy đủ 4 thiết bị**: xem trực tiếp video + poster hướng dẫn từng bước cho **macOS Terminal**, **Windows (giải nén & mở `.exe`)**, **iPhone / iPad** và **Android APK** trên [`threadsstudio.pages.dev/#guides`](https://threadsstudio.pages.dev/#guides).
 - **Ưu đãi khai trương đếm ngược 14 ngày & gạch giá gốc giảm 40% – 70%** từ gói thấp tới cao, kèm **hệ thống kiểm tra chống robot Cloudflare Turnstile** trước khi tạo mã chuyển khoản VietQR.
