@@ -1,5 +1,11 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.11
+- **Trang chủ chính thức mới `https://threadsstudio.pages.dev`**: gọn nhẹ, tông sáng hiện đại, tích hợp **video hướng dẫn cài đặt từng bước** cho **macOS Terminal** (không cần nhập Key khi mở đầu) và **iPhone iOS**, cùng hướng dẫn **Windows** giải nén mở `.exe` trực tiếp.
+- **Hệ thống thông báo bản cập nhật mới tự động** trên cả PC và Mobile (hiện thông báo hệ thống + hộp thoại nhắc tải ngay khi có phiên bản mới).
+- **Thông báo nhắc trên Mobile khi đang xuất video**: tự động gửi thông báo nhắc nếu bạn thoát/chuyển app giữa chừng lúc đang render, giữ tiến trình nền và báo ngay khi xuất MP4 hoàn tất.
+- **Tự động huỷ đơn QR PayOS quá 10 phút** & kiểm tra xác thực 100% quy trình giọng đọc thuần Việt (`Edge-TTS` + khuếch đại âm thanh) trên PC.
+
 ## v3.0.10
 - **Ra mắt Web bán Key tự động PayOS 24/7 (`/shop`)**: thanh toán QR ngân hàng nhanh gọn không cần tạo tài khoản, trả Key ngay trên màn hình cùng nhắc nhở chụp màn hình lưu lại mã Key, tra cứu lại đơn hàng mọi lúc.
 - **Hợp nhất Free & Pro trong 1 bộ cài duy nhất trên PC & Mobile**: 1 file duy nhất cho macOS, Windows, Android và iOS; thiết bị đã từng kích hoạt Key Pro sẽ khóa vĩnh viễn chế độ Free.

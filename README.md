@@ -2,13 +2,13 @@
 
 Ứng dụng tự động biến bài viết & bình luận Threads thành video chuẩn TikTok / YouTube Shorts / YouTube 16:9 nền mờ với giọng đọc thuần Việt tự nhiên, hỗ trợ đầy đủ **PC (macOS 12+ Intel/Chip M, Windows 64-bit)** và **Mobile (iPhone iOS, Android)**.
 
-> **Web Mua Key Pro Tự Động (24/7):** [Mở trang Shop nhận Key ngay qua QR](https://threads-studio-backend.khanhnamnam67.workers.dev/shop) · **Releases:** [Releases mới nhất](https://github.com/namtran915/app-tool-video-threads/releases/latest) · **Kênh thông báo:** [Telegram @toolthreads](https://t.me/toolthreads) · **Hỗ trợ:** Telegram [@namtrann21](https://t.me/namtrann21)
+> **Web Mua Key Pro Tự Động (24/7):** [Mở trang Web nhận Key & Tải App](https://threadsstudio.pages.dev) · **Releases:** [Releases mới nhất](https://github.com/namtran915/app-tool-video-threads/releases/latest) · **Kênh thông báo:** [Telegram @toolthreads](https://t.me/toolthreads) · **Hỗ trợ:** Telegram [@namtrann21](https://t.me/namtrann21)
 
 ---
 
 ## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Từ phiên bản **v3.0.10**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(thiết bị đã từng dùng Key Pro sẽ tự khóa vĩnh viễn chế độ Free)*.
+Từ phiên bản **v3.0.11**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(thiết bị đã từng dùng Key Pro sẽ tự khóa vĩnh viễn chế độ Free)*.
 
 | Thiết bị | Nền tảng | Tải trực tiếp (1 chạm) | Hướng dẫn |
 | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ Từ phiên bản **v3.0.10**, mỗi thiết bị chỉ cần tải **1 bộ cà
 | **Mobile** | **Android** *(APK)* | [Tải Android (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
 | **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
 
-> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** Thêm nguồn `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json` để tải & cập nhật trực tiếp bản `.ipa` trên iPhone · [Mở trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
+> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** Thêm nguồn `https://threadsstudio.pages.dev/api/ios-source.json` để tải & cập nhật trực tiếp bản `.ipa` trên iPhone · [Mở trang Tải & Hướng dẫn Video](https://threadsstudio.pages.dev/#downloads)
 
 ---
 
@@ -39,7 +39,7 @@ Từ phiên bản **v3.0.10**, mỗi thiết bị chỉ cần tải **1 bộ cà
 
 ## Tài liệu hướng dẫn chi tiết
 
-- [Web Mua Key Pro Tự Động 24/7](https://threads-studio-backend.khanhnamnam67.workers.dev/shop)
+- [Web Tải App & Mua Key Pro Tự Động 24/7](https://threadsstudio.pages.dev)
 - [Mục chế độ FREE (chi tiết & lấy Key Free)](./free/README.md)
 - [Mục chế độ PRO (chi tiết & kích hoạt Key)](./pro/README.md)
 - [Hướng dẫn cài đặt trên macOS 12+ (Chip Intel & Chip M)](./docs/CAI_DAT_MACOS.md)
@@ -52,6 +52,6 @@ Từ phiên bản **v3.0.10**, mỗi thiết bị chỉ cần tải **1 bộ cà
 
 ## Liên hệ hỗ trợ & Cấp Key bản quyền
 
-- **Web mua Key tự động 24/7 (PayOS QR):** https://threads-studio-backend.khanhnamnam67.workers.dev/shop
+- **Web mua Key tự động 24/7 (PayOS QR):** https://threadsstudio.pages.dev
 - **Telegram cá nhân (xin Key test 1h & hỗ trợ):** [@namtrann21](https://t.me/namtrann21)
 - **Kênh Telegram thông báo & cập nhật:** [t.me/toolthreads](https://t.me/toolthreads)
