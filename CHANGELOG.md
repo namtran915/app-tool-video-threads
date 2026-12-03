@@ -1,5 +1,9 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.14
+- **Sửa triệt để lỗi quét bài theo chủ đề báo "Không tìm thấy trên Threads"** trên cả PC và Mobile (`Threads Studio`): rút gọn từ khoá quét sang cụm 2–3 từ, tự động thử nhiều biến thể từ khoá kèm fallback thẻ (`serp_type=tags`), xử lý nhanh khi Threads trả trang rỗng.
+- **Nâng cấp hệ thống Mã giảm giá / CTV trên Web `ToolViet Studio` & Key Manager Pro iOS**: hỗ trợ tuỳ chỉnh mức giảm **1%–90%**, chọn giới hạn lượt nhập (hoặc **không giới hạn**), chọn thời hạn (hoặc **vĩnh viễn**), và **khoá thiết bị trên Web** để mỗi thiết bị chỉ áp dụng tối đa 1 mã giảm giá.
+
 ## v3.0.13
 - **Web `ToolViet Studio` tối ưu chuyển đổi & quota**:
   - **Chống chạm trần 1.000 lượt ghi KV/ngày (gói Cloudflare Free)**: gom ghi `/api/shop/visit` và hạ cấp an toàn khi gần ngưỡng quota KV.
