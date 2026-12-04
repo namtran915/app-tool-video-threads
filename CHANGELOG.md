@@ -1,5 +1,12 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.22
+- **Tối ưu app mượt & nhẹ, tăng tốc tạo giọng đọc và dựng video:** Tăng luồng tổng hợp giọng song song (`8` luồng trên Desktop & Mobile), tinh gọn bộ lọc âm thanh giúp tạo giọng và ghép MP4 nhanh nhất có thể.
+- **Tỉ lệ Dọc (`9:16`) và Ngang (`16:9 >= 5 phút`) kèm viền mờ khớp nền:** Chọn tỉ lệ **Ngang 16:9** yêu cầu tổng thời lượng **từ 5 phút trở lên** (nhắc thêm link hoặc gom thêm bài) và tự tạo 2 viền ngoài làm mờ khớp video nền sắc nét ở giữa; chọn tỉ lệ **Dọc** sẽ **không có viền mờ ngoài**.
+- **Cho phép nhiều giọng đọc ngay trong 1 video hoặc 1 bài viết lẻ:** Mặc định giữ 1 giọng chính; hỗ trợ chọn chế độ **Nhiều giọng**, nút **Tách đoạn · Nhiều giọng** chia 1 bài viết lẻ thành nhiều đoạn luân phiên giọng, và chỉnh giọng riêng từng đoạn trên cả PC và Mobile.
+- **Thêm mục Nháp & tự khôi phục khi văng app / hết pin (cho TẤT CẢ bản Free & Pro):** Tự động lưu bản nháp vào máy trong lúc làm video, mở lại app sẽ tự hiện thông báo **Tiếp tục bản nháp đang dở** hoặc **Xoá nháp**, kèm nút **Nháp** để xem/tiếp tục/xoá bất kỳ lúc nào.
+- **Tự động báo cáo phát hành lên kênh `@toolthreads` (`-1005837742448`):** Tự tạo ảnh tổng hợp chức năng mới kèm ghi chú thay đổi và link tải để gửi về kênh thông báo.
+
 ## v3.0.21
 - **Ghép ngẫu nhiên nhiều link & bài thú vị thành video dài:** Tự bốc ngẫu nhiên bài Threads hay *(lọc bỏ tin quảng cáo/tuyển dụng)* hoặc dán danh sách nhiều link để xáo trộn và ghép thành **1 video dài đúng số phút đã chọn** trên cả **Desktop** và **Mobile**.
 - **Sửa triệt để lỗi quét & gợi ý sản phẩm Affiliate:** Phân tích từng mệnh đề phủ định (*"ko tai nghe ko dây"*, *"đừng mua AirPods fake"*), so sánh (*"ngon hơn AirPods"*), tầm giá và loại có dây/không dây — không còn gom nhầm `AirPods` khi hỏi tai nghe có dây hoặc bị chê trong bình luận.
