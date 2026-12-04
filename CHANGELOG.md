@@ -1,5 +1,11 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.16
+- **Nâng cấp giọng đọc Mobile chuẩn Neural & đọc chữ ảnh tin nhắn (OCR):** Mobile dùng trực tiếp Microsoft Edge Neural (`HoaiMyNeural` / `NamMinhNeural`), đồng thời hỗ trợ đọc chữ trong ảnh tin nhắn và hiển thị ảnh đính kèm bài viết trong preview/video trên macOS, Windows, iOS và Android.
+- **Sửa triệt để lỗi `$1 $1` & vuốt 60fps trên Mobile:** Khắc phục lỗi regex `$1` khi quét Threads, tối ưu danh sách & thanh trượt chống giật lag đáng kể.
+- **Lọc tin tuyển dụng/nhận mẫu Affiliate & tự cuộn lên kết quả trên Mobile:** Bỏ qua tin tuyển CTV/KOC/nhận mẫu/seeding/booking trên cả PC và Mobile, chỉ giữ các bài hỏi mua kèm bình luận sản phẩm tốt; tự động cuộn mượt tới kết quả ngay khi quét xong.
+- **Giao diện Web `threadsstudio.pages.dev` song ngữ VI / EN:** Đẩy mạnh ưu đãi Free 5 video/ngày lên đầu trang và bổ sung nút chuyển ngôn ngữ Tiếng Việt / English.
+
 ## v3.0.15
 - **Cho phép dùng lại Key Free khi Key Pro hết hạn:** Gỡ bỏ hoàn toàn cơ chế khóa chế độ Free trên thiết bị từng kích hoạt Key Pro; khi Key Pro hết hạn có thể quay lại lấy và dùng Key Free (5 lượt/ngày) bình thường trên Backend, PC và Mobile.
 - **Nâng cấp giao diện Web (`threadsstudio.pages.dev`):** Làm mới thẩm mỹ trang chủ, trang thanh toán QR và trang nhận Key Free theo phong cách sáng gọn, sắc nét trên cả desktop và mobile.
