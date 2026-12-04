@@ -1,5 +1,13 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.18
+- **2 phong cách dựng video (Hài hước & Kể chuyện):** Mỗi phong cách có bộ giọng chính, luân phiên giọng bình luận, nhạc nền (`Lofi vui nhộn` / `Piano & Ambient nhẹ`), hiệu ứng âm thanh (`Pop`, `Boing`, `Whoosh`, chuyển cảnh) và nhịp đọc nhanh hoặc chậm có ngắt nghỉ, trên cả Desktop và Mobile.
+- **Giọng đọc chuẩn Miền Bắc & thanh tiến trình `%` trên Mobile:** 4 hồ sơ giọng Bắc (nữ trẻ, nam trẻ, nữ truyền cảm, nam trầm) và thanh `%` hiển thị từng bước tạo giọng, dựng hình, lưu video.
+- **Key lưu theo mã máy:** Nhập lại đúng Key trên cùng thiết bị luôn được (không còn báo không thể nhập lại), có thể nhập Key mới mua để thay Key cũ, Key dùng ở máy khác vẫn bị từ chối.
+- **Quên / mất Key:** Nút mở thẳng trang tra cứu trên web và tự điền mã máy; tra cứu bằng số điện thoại (`0...`, `84...`, `+84...`) đồng bộ cả Key đã kích hoạt trong app PC, Mobile, Admin và Telegram.
+- **Màn Key trên PC & Mobile gọn hơn:** Nút Kích hoạt chỉ hiện khi ô Key có nội dung, nút Get Key lớn ngay dưới ô nhập và nút Mua Key nằm dưới Get Key; dán Key Free vào ô Key chính cũng kích hoạt được.
+- **Giao diện PC bo tròn toàn bộ & web đổi tên `toolvietstd`:** Góc bo tròn chuẩn hình học cho thẻ, nút, nhãn, ô nhập; web có thanh tiến trình cuộn, tab trượt, viền sáng chạy quanh khung demo, hiệu ứng nghiêng nhẹ và ánh sáng theo con trỏ (tắt khi bật giảm chuyển động).
+
 ## v3.0.17
 - **Tự động dịch từ viết tắt tiếng Việt & từ điển riêng trên Mobile (Free & Pro):** Mở rộng từ điển ~200 từ + cụm từ viết tắt tiếng Việt, hỗ trợ từ chứa số (`t2`–`t7`, `k0`, `q1`–`q12`, `2hand`), kèm công tắc bật/tắt, ô thử câu và mục thêm từ viết tắt cá nhân.
 - **Hiển thị đầy đủ ảnh bài viết & bình luận trên Mobile (Free & Pro):** Hợp nhất ảnh SSR & WebView, thêm `Referer` khi tải ảnh CDN, giữ ảnh ở chế độ Free, bổ sung ảnh thu nhỏ trên từng đoạn, xem trước `< 1/N >` và chọn thêm ảnh từ máy.
