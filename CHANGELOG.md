@@ -3,6 +3,8 @@
 ## v3.0.14
 - **Sửa triệt để lỗi quét bài theo chủ đề báo "Không tìm thấy trên Threads"** trên cả PC và Mobile (`Threads Studio`): rút gọn từ khoá quét sang cụm 2–3 từ, tự động thử nhiều biến thể từ khoá kèm fallback thẻ (`serp_type=tags`), xử lý nhanh khi Threads trả trang rỗng.
 - **Nâng cấp hệ thống Mã giảm giá / CTV trên Web `ToolViet Studio` & Key Manager Pro iOS**: hỗ trợ tuỳ chỉnh mức giảm **1%–90%**, chọn giới hạn lượt nhập (hoặc **không giới hạn**), chọn thời hạn (hoặc **vĩnh viễn**), và **khoá thiết bị trên Web** để mỗi thiết bị chỉ áp dụng tối đa 1 mã giảm giá.
+- **Tăng tốc quét bài SSR tiếng Việt (< 1 giây) & lọc sạch ký tự rác**: sửa triệt để lỗi hiển thị ký tự lạ UTF-8 khi quét Threads, tự loại bỏ dòng rác giao diện và chạy song song nhiều luồng tìm kiếm trên PC & Mobile.
+- **Nghe thử giọng đọc trực tiếp & giao diện Mobile Studio 3 tab mới**: thêm nút **Nghe thử giọng / Dừng** ngay trong lúc chỉnh sửa, thanh trượt tốc độ đọc `0.75x – 1.60x`, khung quét chủ đề ngay tại Bước 1 và bố cục 3 tab gọn nhẹ (**Giọng & Nhạc · Giao diện & Nền · Kịch bản**).
 
 ## v3.0.13
 - **Web `ToolViet Studio` tối ưu chuyển đổi & quota**:
