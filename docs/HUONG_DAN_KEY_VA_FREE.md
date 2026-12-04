@@ -22,4 +22,5 @@
 - Mở ứng dụng bản Free → bấm nút **Lấy Key miễn phí hôm nay** → trình duyệt mở liên kết vượt link.
 - Sau khi hoàn tất vượt link, copy mã Key ngày hôm đó dán vào ô kích hoạt (hoặc bấm kiểm tra tự động) để mở khoá **5 lượt xuất video mỗi ngày**.
 - Bộ đếm lượt tự reset vào **00:00 mỗi ngày (giờ Việt Nam)**. Thao tác quét bài viết & nghe thử giọng đọc không bị trừ lượt.
+- Thiết bị từng sử dụng **Key Pro** vẫn có thể lấy và sử dụng lại **Key Free (5 lượt/ngày)** bình thường sau khi Key Pro hết hạn.
 - Bản Free khoá 3 tính năng nâng cao dành riêng cho bản Pro: **Ghép video dài (20–60 phút)**, **Xử lý hàng loạt nhiều link**, và **Quét & gom bình luận Affiliate**.

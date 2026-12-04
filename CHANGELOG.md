@@ -1,5 +1,11 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.15
+- **Cho phép dùng lại Key Free khi Key Pro hết hạn:** Gỡ bỏ hoàn toàn cơ chế khóa chế độ Free trên thiết bị từng kích hoạt Key Pro; khi Key Pro hết hạn có thể quay lại lấy và dùng Key Free (5 lượt/ngày) bình thường trên Backend, PC và Mobile.
+- **Nâng cấp giao diện Web (`threadsstudio.pages.dev`):** Làm mới thẩm mỹ trang chủ, trang thanh toán QR và trang nhận Key Free theo phong cách sáng gọn, sắc nét trên cả desktop và mobile.
+- **Sửa triệt để âm thanh trên PC & Mobile:** Khắc phục lỗi cache/ghép đoạn MP3 giọng đọc, cải thiện nghe thử giọng, giữ cao độ tự nhiên khi chỉnh tốc độ trên iOS/Android, xử lý nhạc nền và ghép âm thanh vào MP4 ổn định.
+- **Cải thiện mạnh quét bài Threads trên Mobile (iOS & Android):** Xử lý triệt để lỗi xung đột khi quét nhiều truy vấn, khôi phục đủ chỉ số tương tác, tự mở rộng và cuộn nạp đầy đủ bình luận cũng như tăng độ ổn định tìm kiếm theo chủ đề.
+
 ## v3.0.14
 - **Sửa triệt để lỗi quét bài theo chủ đề báo "Không tìm thấy trên Threads"** trên cả PC và Mobile (`Threads Studio`): rút gọn từ khoá quét sang cụm 2–3 từ, tự động thử nhiều biến thể từ khoá kèm fallback thẻ (`serp_type=tags`), xử lý nhanh khi Threads trả trang rỗng.
 - **Nâng cấp hệ thống Mã giảm giá / CTV trên Web `ToolViet Studio` & Key Manager Pro iOS**: hỗ trợ tuỳ chỉnh mức giảm **1%–90%**, chọn giới hạn lượt nhập (hoặc **không giới hạn**), chọn thời hạn (hoặc **vĩnh viễn**), và **khoá thiết bị trên Web** để mỗi thiết bị chỉ áp dụng tối đa 1 mã giảm giá.
@@ -31,7 +37,7 @@
 
 ## v3.0.10
 - **Ra mắt Web bán Key tự động PayOS 24/7 (`/shop`)**: thanh toán QR ngân hàng nhanh gọn không cần tạo tài khoản, trả Key ngay trên màn hình cùng nhắc nhở chụp màn hình lưu lại mã Key, tra cứu lại đơn hàng mọi lúc.
-- **Hợp nhất Free & Pro trong 1 bộ cài duy nhất trên PC & Mobile**: 1 file duy nhất cho macOS, Windows, Android và iOS; thiết bị đã từng kích hoạt Key Pro sẽ khóa vĩnh viễn chế độ Free.
+- **Hợp nhất Free & Pro trong 1 bộ cài duy nhất trên PC & Mobile**: 1 file duy nhất cho macOS, Windows, Android và iOS *(lưu ý: từ v3.0.15 đã gỡ bỏ giới hạn cũ, cho phép dùng lại Key Free sau khi Key Pro hết hạn)*.
 - **Nền mờ 2 bên kiểu YouTube cho video dài (`16:9`)**: giữ khung nội dung nét ở giữa và làm mờ mềm 2 bên trên cả PC, iOS và Android.
 - **Tự lọc bỏ link quảng cáo của người khác khi quét sản phẩm & bình luận**: tự động xoá link affiliate đối thủ và bình luận spam link khi gom nội dung dựng video.
 - **Hoàn thiện Mobile 100% như PC**: đồng bộ quét `threads.com` + `text_fragments`, sửa triệt để lỗi chính tả tiếng Việt (`vitamin C`, `size M`, `e-commerce`...), nâng cấp giọng đọc thuần Việt trên iOS & Android, gỡ bỏ toàn bộ thông tin liên hệ cá nhân cũ và tích hợp nút **Mua Key Pro Tự Động (24/7)** ngay trong app.

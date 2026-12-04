@@ -2,7 +2,7 @@
 
 Phiên bản hợp nhất hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**, **Windows 10/11 (64-bit)**, **Android** và **iPhone / iPad (iOS)**.
 
-> **Quyền lợi chế độ FREE:** Tạo và xuất video MP4 miễn phí **5 lượt / ngày** (tự động reset lúc **00:00 giờ Việt Nam**) bằng cách **vượt link Link4M lấy Key Free mỗi ngày**. *(Lưu ý: thiết bị đã từng kích hoạt Key Pro sẽ khóa vĩnh viễn chế độ Free).*
+> **Quyền lợi chế độ FREE:** Tạo và xuất video MP4 miễn phí **5 lượt / ngày** (tự động reset lúc **00:00 giờ Việt Nam**) bằng cách **vượt link Link4M lấy Key Free mỗi ngày**. *(Lưu ý: thiết bị từng kích hoạt Key Pro vẫn dùng lại được chế độ Free bình thường sau khi Key Pro hết hạn).*
 
 ---
 
