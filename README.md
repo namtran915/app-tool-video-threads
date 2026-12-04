@@ -8,7 +8,7 @@
 
 ## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Từ phiên bản **v3.0.19**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*.
+Từ phiên bản **v3.0.20**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*.
 
 > **Video hướng dẫn cài đặt từng bước cho đủ 4 nền tảng (macOS, Windows, iPhone iOS, Android):** [Mở mục Video Hướng Dẫn Cài (#guides)](https://toolvietstd.pages.dev/#guides)
 

@@ -1,5 +1,13 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.20
+- **Dựng video nhanh hơn:** Giọng đọc, âm thanh và các phần video dài xử lý song song, ảnh thẻ giải mã một lần; nền mờ 2 bên dựng nhanh gấp khoảng 2 lần.
+- **Nền giữ nét như gốc, hai bên mờ sâu hơn** trên Desktop và Mobile.
+- **Chọn thời lượng 1–10 phút, 20, 30, 45, 60, 90, 120 phút:** tự gom nhiều bài để đủ thời lượng, cho phép dài hơn một chút.
+- **Lọc kể chuyện:** bỏ quảng cáo phim, tin tuyển dụng, nhận mẫu (vẫn nhận bài kể lại nội dung phim) và thêm chế độ chọn ngẫu nhiên bình luận người dùng cùng kể chuyện.
+- **Giao diện sáng hơn, mượt hơn:** Desktop khoảng 30fps, sửa giật khi vuốt trên macOS; Web có thêm hiệu ứng thẻ nổi và thanh đầu trang.
+- **Tối ưu RAM Mobile** và dựng video nhẹ hơn.
+
 ## v3.0.19
 - **Tên miền mới `toolvietstd.pages.dev`:** Web chính thức chuyển sang `https://toolvietstd.pages.dev`, tên web vẫn là **ToolViet Studio**. Các nút Mua Key, tra cứu Key và cập nhật trong app PC, Mobile và Admin đều trỏ về tên miền mới; tên miền cũ `threadsstudio.pages.dev` vẫn chạy để bản app cũ không bị gián đoạn.
 
