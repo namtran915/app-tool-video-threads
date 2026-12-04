@@ -1,5 +1,11 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.17
+- **Tự động dịch từ viết tắt tiếng Việt & từ điển riêng trên Mobile (Free & Pro):** Mở rộng từ điển ~200 từ + cụm từ viết tắt tiếng Việt, hỗ trợ từ chứa số (`t2`–`t7`, `k0`, `q1`–`q12`, `2hand`), kèm công tắc bật/tắt, ô thử câu và mục thêm từ viết tắt cá nhân.
+- **Hiển thị đầy đủ ảnh bài viết & bình luận trên Mobile (Free & Pro):** Hợp nhất ảnh SSR & WebView, thêm `Referer` khi tải ảnh CDN, giữ ảnh ở chế độ Free, bổ sung ảnh thu nhỏ trên từng đoạn, xem trước `< 1/N >` và chọn thêm ảnh từ máy.
+- **Giao diện PC macOS & Windows bo tròn hiện đại:** Thẻ `RoundedCard` bo góc đổ bóng nhẹ, nhãn `RPill` bo tròn và bảng màu sạch nét.
+- **Giao diện Web `threadsstudio.pages.dev` tinh chỉnh thẩm mỹ & hiệu ứng:** Hoạt ảnh mượt (`heroRise`, `IntersectionObserver`, đếm số thống kê trực tiếp, chuyển ảnh mượt) và tuân thủ `prefers-reduced-motion`.
+
 ## v3.0.16
 - **Nâng cấp giọng đọc Mobile chuẩn Neural & đọc chữ ảnh tin nhắn (OCR):** Mobile dùng trực tiếp Microsoft Edge Neural (`HoaiMyNeural` / `NamMinhNeural`), đồng thời hỗ trợ đọc chữ trong ảnh tin nhắn và hiển thị ảnh đính kèm bài viết trong preview/video trên macOS, Windows, iOS và Android.
 - **Sửa triệt để lỗi `$1 $1` & vuốt 60fps trên Mobile:** Khắc phục lỗi regex `$1` khi quét Threads, tối ưu danh sách & thanh trượt chống giật lag đáng kể.
