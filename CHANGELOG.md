@@ -1,5 +1,9 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.21
+- **Ghép ngẫu nhiên nhiều link & bài thú vị thành video dài:** Tự bốc ngẫu nhiên bài Threads hay *(lọc bỏ tin quảng cáo/tuyển dụng)* hoặc dán danh sách nhiều link để xáo trộn và ghép thành **1 video dài đúng số phút đã chọn** trên cả **Desktop** và **Mobile**.
+- **Sửa triệt để lỗi quét & gợi ý sản phẩm Affiliate:** Phân tích từng mệnh đề phủ định (*"ko tai nghe ko dây"*, *"đừng mua AirPods fake"*), so sánh (*"ngon hơn AirPods"*), tầm giá và loại có dây/không dây — không còn gom nhầm `AirPods` khi hỏi tai nghe có dây hoặc bị chê trong bình luận.
+
 ## v3.0.20
 - **Dựng video nhanh hơn:** Giọng đọc, âm thanh và các phần video dài xử lý song song, ảnh thẻ giải mã một lần; nền mờ 2 bên dựng nhanh gấp khoảng 2 lần.
 - **Nền giữ nét như gốc, hai bên mờ sâu hơn** trên Desktop và Mobile.
