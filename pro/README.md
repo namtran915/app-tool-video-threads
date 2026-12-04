@@ -2,7 +2,7 @@
 
 Phiên bản hợp nhất hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**, **Windows 10/11 (64-bit)**, **Android** và **iPhone / iPad (iOS)**.
 
-> **Quyền lợi chế độ PRO:** Mua Key trực tiếp tại [Web Shop 24/7](https://threads-studio-backend.khanhnamnam67.workers.dev/shop), kích hoạt nhanh, **KHÔNG cần vượt link**, xuất video **không giới hạn lượt mỗi ngày** và mở khóa toàn bộ tính năng nâng cao.
+> **Quyền lợi chế độ PRO:** Mua Key trực tiếp tại [Web ToolViet Studio 24/7](https://toolvietstd.pages.dev), kích hoạt nhanh, **KHÔNG cần vượt link**, xuất video **không giới hạn lượt mỗi ngày** và mở khóa toàn bộ tính năng nâng cao.
 
 ---
 
@@ -15,23 +15,23 @@ Phiên bản hợp nhất hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**
 | **Android** *(APK)* | `ThreadsStudio-Android.apk` | [Tải Android (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android.apk) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 | **iPhone / iPad** *(iOS sideload)* | `ThreadsStudio-iOS.ipa` | [Tải iOS (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS.ipa) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 
-> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json` · [Trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
+> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** `https://toolvietstd.pages.dev/api/ios-source.json` · [Trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
 
 ---
 
 ## Toàn bộ tính năng mở khóa trên chế độ PRO
 
 - **Xuất video không giới hạn lượt/ngày**, không hiển thị vượt link Link4M.
-- **Ghép video kể chuyện dài 20–60 phút** với khung hình `16:9` nền mờ 2 bên kiểu YouTube.
-- **Quét hàng loạt nhiều link Threads cùng lúc** & tự động xếp hàng dựng video.
+- **Ghép video kể chuyện dài 1–120 phút** với khung hình **Ngang `16:9 >= 5 phút`** viền mờ khớp nền giữa hoặc **Dọc `9:16`** không viền mờ.
+- **Quét hàng loạt nhiều link Threads cùng lúc** & ghép ngẫu nhiên nhiều bài thú vị thành video dài.
 - **Săn bài hỏi sản phẩm & gom bình luận Affiliate**, tự lọc bỏ link quảng cáo của người khác.
-- **Lưu Preset Kênh, Xem trước thẻ trực tiếp, Tự chèn nhãn Meme theo cảm xúc & xuất Caption SEO** đồng bộ trên cả PC & Mobile.
+- **Nhiều giọng trong 1 video / tách đoạn bài lẻ, tự lưu bản Nháp chống mất bài, Lưu Preset Kênh, Xem trước thẻ trực tiếp, Tự chèn nhãn Meme theo cảm xúc & xuất Caption SEO** đồng bộ trên cả PC & Mobile.
 
 ---
 
 ## Cách mua & kích hoạt Key bản quyền
 
-1. Truy cập **Web Shop 24/7**: https://threads-studio-backend.khanhnamnam67.workers.dev/shop (không cần tạo tài khoản, quét QR nhận Key ngay và nhớ chụp màn hình lưu lại mã Key).
+1. Truy cập **Web ToolViet Studio 24/7**: https://toolvietstd.pages.dev (không cần tạo tài khoản, quét QR nhận Key ngay và nhớ chụp màn hình lưu lại mã Key).
 2. Mở app **Threads Studio** -> nhập **Họ và tên**, **Số điện thoại** và **Mã Key bản quyền** -> bấm **Kích hoạt**.
 3. Xem chi tiết thêm tại [Hướng dẫn kích hoạt Key](../docs/HUONG_DAN_KEY_VA_FREE.md).
 

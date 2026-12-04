@@ -15,7 +15,7 @@ Phiên bản hợp nhất hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**
 | **Android** *(APK)* | `ThreadsStudio-Android.apk` | [Tải Android (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android.apk) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 | **iPhone / iPad** *(iOS sideload)* | `ThreadsStudio-iOS.ipa` | [Tải iOS (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS.ipa) | [Xem hướng dẫn Mobile](../docs/CAI_DAT_MOBILE.md) |
 
-> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** `https://threads-studio-backend.khanhnamnam67.workers.dev/api/ios-source.json` · [Trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
+> **iPhone / iPad (AltStore / SideStore / ESign Source URL):** `https://toolvietstd.pages.dev/api/ios-source.json` · [Trang Releases đầy đủ](https://github.com/namtran915/app-tool-video-threads/releases)
 
 ---
 
@@ -30,7 +30,7 @@ Phiên bản hợp nhất hỗ trợ đầy đủ **macOS 12+ (Intel & Chip M)**
 
 ## Tính năng trên chế độ FREE
 
-- **Được dùng miễn phí:** Nhập link Threads quét bài & bình luận nhiều tim; giọng đọc thuần Việt tự nhiên; làm mờ tên / che từ vi phạm; nền chuyển động theo chủ đề; tự động kiểm tra cập nhật.
-- **Tính năng thuộc chế độ PRO:** Ghép video kể chuyện dài 20–60 phút, quét hàng loạt nhiều link cùng lúc, quét sản phẩm Affiliate, và xuất không giới hạn lượt/ngày.
+- **Được dùng miễn phí:** Nhập link Threads quét bài & bình luận nhiều tim; chọn tỉ lệ **Dọc (`9:16` không viền mờ)** / **Ngang (`16:9 >= 5 phút` viền mờ khớp nền giữa)**; đọc **nhiều giọng trong 1 video** hoặc tách đoạn 1 bài viết lẻ; tự động lưu **Nháp** khi văng app / hết pin; giọng đọc thuần Việt tự nhiên; làm mờ tên / che từ vi phạm; nền chuyển động theo chủ đề; tự động kiểm tra cập nhật.
+- **Tính năng thuộc chế độ PRO:** Ghép video kể chuyện dài 1–120 phút, quét hàng loạt nhiều link cùng lúc, quét sản phẩm Affiliate, và xuất không giới hạn lượt/ngày.
 
-Điều hướng nhanh: **[Trang chủ](../README.md)** · **[Mua Key PRO 24/7](https://threads-studio-backend.khanhnamnam67.workers.dev/shop)** · Telegram [@namtrann21](https://t.me/namtrann21) · [t.me/toolthreads](https://t.me/toolthreads)
+Điều hướng nhanh: **[Trang chủ](../README.md)** · **[Mua Key PRO 24/7](https://toolvietstd.pages.dev)** · Telegram [@namtrann21](https://t.me/namtrann21) · [t.me/toolthreads](https://t.me/toolthreads)

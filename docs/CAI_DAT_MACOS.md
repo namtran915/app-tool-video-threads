@@ -6,9 +6,7 @@
 - Dung lượng trống khuyến nghị: tối thiểu **2–3 GB** để lưu bộ nhớ đệm và xuất video chất lượng cao.
 
 ## Các bước cài đặt (1 chạm)
-1. Tải đúng file từ mục **Releases**:
-   - Bản Pro: `ThreadsVideoMaker-Pro-macOS-Universal.dmg`
-   - Bản Free: `ThreadsVideoMaker-Free-macOS-Universal.dmg`
+1. Tải file hợp nhất `ThreadsVideoMaker-macOS-Universal.dmg` (dùng chung cho Free & Pro) từ [ToolViet Studio](https://toolvietstd.pages.dev/#downloads) hoặc mục **Releases**.
 2. Nhấp đúp mở file `.dmg`:
    - Có sẵn biểu tượng ứng dụng kéo vào **Applications** và tệp **`Mo_App_Lan_Dau.command`** để tự cài vào `/Applications` và mở ngay.
    - Ở lần đầu mở, nếu macOS hiện thông báo bảo mật *"Apple không thể kiểm tra xem đó có phải là phần mềm độc hại không"*, hãy **nhấp chuột phải** (hoặc giữ `Control` + bấm) vào ứng dụng (hoặc vào `Mo_App_Lan_Dau.command`) → chọn **Mở (Open)** → bấm **Mở (Open)**.
@@ -22,10 +20,7 @@ Nếu bấm đúp bị chặn bởi Gatekeeper:
 1. Nhấn **OK / Huỷ**.
 2. Vào **Tuỳ chọn hệ thống / Cài đặt hệ thống (System Settings)** → **Quyền riêng tư & Bảo mật (Privacy & Security)**.
 3. Cuộn xuống dưới bấm **Vẫn mở (Open Anyway)** → nhập mật khẩu máy để xác nhận.
-4. Hoặc mở **Terminal** và chạy đúng 1 dòng tương ứng với bản bạn tải:
-   ```bash
-   xattr -cr "/Applications/Threads Video Maker Free.app" && open "/Applications/Threads Video Maker Free.app"
-   ```
+4. Hoặc mở **Terminal** và chạy đúng 1 dòng lệnh sau:
    ```bash
    xattr -cr "/Applications/Threads Video Maker.app" && open "/Applications/Threads Video Maker.app"
    ```
