@@ -8,16 +8,16 @@
 
 ## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Từ phiên bản **v3.0.23**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*. Hỗ trợ đọc ảnh tin nhắn đa app có phân vai thoại, dựng đủ Bộ Cap (Tiêu đề / Mô tả / Cap chung / Hashtag), tự kiểm tra mạng và thử lại giọng đọc, tối ưu RAM kèm dung lượng MB ngay trên thanh tiến trình, và phân tích sâu câu chuyện để đề xuất giọng đọc phù hợp.
+Từ phiên bản **v3.0.24**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*. Hỗ trợ đọc ảnh tin nhắn đa app có phân vai thoại, dựng đủ Bộ Cap (Tiêu đề / Mô tả / Cap chung / Hashtag), tự kiểm tra mạng và thử lại giọng đọc, tối ưu RAM kèm dung lượng MB ngay trên thanh tiến trình, và phân tích sâu câu chuyện để đề xuất giọng đọc phù hợp.
 
 > **Video hướng dẫn cài đặt từng bước cho đủ 4 nền tảng (macOS, Windows, iPhone iOS, Android):** [Mở mục Video Hướng Dẫn Cài (#guides)](https://toolvietstd.pages.dev/#guides)
 
 | Thiết bị | Nền tảng | Tải trực tiếp (1 chạm) | Hướng dẫn |
 | :--- | :--- | :--- | :--- |
-| **PC** | **macOS 12+** *(Intel & Chip M Universal)* | [Tải macOS (.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-macOS-Universal.dmg) | [Cài macOS](./docs/CAI_DAT_MACOS.md) |
-| **PC** | **Windows 10 / 11** *(64-bit)* | [Tải Windows (.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Win64.zip) | [Cài Windows](./docs/CAI_DAT_WINDOWS.md) |
-| **Mobile** | **Android** *(APK)* | [Tải Android (.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
-| **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS (.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
+| **PC** | **macOS 12+** *(Intel & Chip M Universal)* | [Tải macOS (-v3.0.24.dmg)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-macOS-Universal-v3.0.24.dmg) | [Cài macOS](./docs/CAI_DAT_MACOS.md) |
+| **PC** | **Windows 10 / 11** *(64-bit)* | [Tải Windows (-v3.0.24.zip)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsVideoMaker-Win64-v3.0.24.zip) | [Cài Windows](./docs/CAI_DAT_WINDOWS.md) |
+| **Mobile** | **Android** *(APK)* | [Tải Android (-v3.0.24.apk)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-Android-v3.0.24.apk) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
+| **Mobile** | **iPhone / iPad** *(iOS sideload)* | [Tải iOS (-v3.0.24.ipa)](https://github.com/namtran915/app-tool-video-threads/releases/latest/download/ThreadsStudio-iOS-v3.0.24.ipa) | [Cài Mobile](./docs/CAI_DAT_MOBILE.md) |
 
 > **iPhone / iPad (AltStore / SideStore / ESign Source URL):** Thêm nguồn `https://toolvietstd.pages.dev/api/ios-source.json` để tải & cập nhật trực tiếp bản `.ipa` trên iPhone · [Mở trang Tải & Hướng dẫn Video](https://toolvietstd.pages.dev/#downloads)
 

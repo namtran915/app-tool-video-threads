@@ -1,5 +1,10 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.24
+- **Khắc phục nút menu 3 gạch trên web Mobile (`<= 720px`) & bổ sung khung iPhone 17 Pro / MacBook Pro:** Nút menu trên điện thoại hiển thị rõ nét trong khung, mở gọn ngăn kéo điều hướng và nút hành động; website bổ sung ảnh thực tế Mobile đặt trong khung iPhone 17 Pro (Dynamic Island) kèm khung MacBook Pro cho ảnh máy tính.
+- **Chuẩn hoá hậu tố phiên bản `-v3.0.24` cho bộ cài & ảnh cập nhật:** Toàn bộ bộ cài macOS, Windows, Android, iOS và bộ ảnh giao diện đều gắn tên phiên bản rõ ràng trước phần mở rộng.
+- **Ổn định bản quyền sau nâng cấp & tự chụp ảnh bản phát hành:** Bảo vệ không tự khoá nhầm bản quyền khi cập nhật mã nguồn / lên phiên bản mới, tự xoá cờ khoá cũ hợp lệ khi chữ ký toàn vẹn khớp, và sửa tràn huy hiệu `PRO 1080p` trên Mobile.
+
 ## v3.0.23
 - **Đọc nội dung ảnh tin nhắn đa ứng dụng (Messenger, Zalo, Instagram, WhatsApp, Telegram, iMessage, Discord, TikTok, Threads...):** Tự lọc thanh trạng thái, phân biệt lượt thoại trái/phải và đọc tự nhiên bên trong video trên cả Desktop & Mobile.
 - **Dựng trọn bộ Cap Tiêu đề, Mô tả, Cap chung toàn bộ video & Hashtag sẵn để làm:** Tự tổng hợp bộ nội dung đăng bài hoàn chỉnh và hỗ trợ sao chép từng phần trên cả Desktop & Mobile.
