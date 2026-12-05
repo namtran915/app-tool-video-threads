@@ -1,5 +1,12 @@
 # Nhật ký phiên bản (Changelog)
 
+## v3.0.23
+- **Đọc nội dung ảnh tin nhắn đa ứng dụng (Messenger, Zalo, Instagram, WhatsApp, Telegram, iMessage, Discord, TikTok, Threads...):** Tự lọc thanh trạng thái, phân biệt lượt thoại trái/phải và đọc tự nhiên bên trong video trên cả Desktop & Mobile.
+- **Dựng trọn bộ Cap Tiêu đề, Mô tả, Cap chung toàn bộ video & Hashtag sẵn để làm:** Tự tổng hợp bộ nội dung đăng bài hoàn chỉnh và hỗ trợ sao chép từng phần trên cả Desktop & Mobile.
+- **Sửa lỗi không tạo được âm thanh bằng tự kiểm tra mạng & thử lại nhiều lần:** Tự động kiểm tra kết nối Internet, đợi mạng ổn định và thử lại nhiều lớp kèm dự phòng giọng trực tuyến/ngoại tuyến.
+- **Tối ưu RAM trên mọi thiết bị & hiện dung lượng trên thanh tiến trình:** Giới hạn luồng nặng RAM, giải phóng khung karaoke/Chromium từng chặng cho video dài, và hiển thị trực tiếp `MB` trên thanh cho đến khi đầy `100%` và `Xong`.
+- **Hệ thống phân tích sâu câu chuyện & đề xuất giọng đọc phù hợp:** Phân tích chủ đề, sắc thái, cao trào, ngôi kể, đối thoại và tự gợi ý giọng chính, giọng bình luận cùng nhạc nền khớp ngữ cảnh.
+
 ## v3.0.22
 - **Tối ưu app mượt & nhẹ, tăng tốc tạo giọng đọc và dựng video:** Tăng luồng tổng hợp giọng song song (`8` luồng trên Desktop & Mobile), tinh gọn bộ lọc âm thanh giúp tạo giọng và ghép MP4 nhanh nhất có thể.
 - **Tỉ lệ Dọc (`9:16`) và Ngang (`16:9 >= 5 phút`) kèm viền mờ khớp nền:** Chọn tỉ lệ **Ngang 16:9** yêu cầu tổng thời lượng **từ 5 phút trở lên** (nhắc thêm link hoặc gom thêm bài) và tự tạo 2 viền ngoài làm mờ khớp video nền sắc nét ở giữa; chọn tỉ lệ **Dọc** sẽ **không có viền mờ ngoài**.

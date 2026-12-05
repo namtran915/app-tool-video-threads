@@ -8,7 +8,7 @@
 
 ## Tải bộ cài hợp nhất (1 file duy nhất cho mỗi thiết bị)
 
-Từ phiên bản **v3.0.22**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*. Hỗ trợ tự lưu bản **Nháp** trên máy cho tất cả bản Free & Pro, chọn tỉ lệ Dọc (`9:16`) / Ngang (`16:9 >= 5 phút` tự viền mờ ngoài khớp nền giữa), và đọc nhiều giọng trong 1 video hoặc tách đoạn 1 bài viết lẻ.
+Từ phiên bản **v3.0.23**, mỗi thiết bị chỉ cần tải **1 bộ cài duy nhất**. Mở app để dùng ngay **chế độ Free (5 lượt/ngày qua vượt link)** hoặc nhập **Key Pro** để mở khóa toàn bộ tính năng nâng cao *(khi Key Pro hết hạn vẫn quay lại lấy và dùng Key Free 5 lượt/ngày bình thường)*. Hỗ trợ đọc ảnh tin nhắn đa app có phân vai thoại, dựng đủ Bộ Cap (Tiêu đề / Mô tả / Cap chung / Hashtag), tự kiểm tra mạng và thử lại giọng đọc, tối ưu RAM kèm dung lượng MB ngay trên thanh tiến trình, và phân tích sâu câu chuyện để đề xuất giọng đọc phù hợp.
 
 > **Video hướng dẫn cài đặt từng bước cho đủ 4 nền tảng (macOS, Windows, iPhone iOS, Android):** [Mở mục Video Hướng Dẫn Cài (#guides)](https://toolvietstd.pages.dev/#guides)
 
